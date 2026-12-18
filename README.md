@@ -12,15 +12,15 @@ Proyek akhir gantungan kunci interaktif berbasis ESP32 DevKit dengan layar OLED 
 - **Keandalan Sistem:** Menggunakan *watchdog timer* 5 detik dan *finite state machine* (FSM) dengan pewaktuan non-blocking berbasis `millis()`.
 
 ## Daftar Komponen
-- ESP32 DevKit (`esp32doit-devkit-v1`)
-- Layar OLED SSD1306 128×64 piksel (I2C, alamat `0x3C`)
+- ESP32 DevKit 
+- Layar OLED SSD1306 128×64 piksel 
 - Sensor sentuh kapasitif TTP223
 - Saklar geser SPDT (3 pin)
 - Modul sensor cahaya LDR GL5516
-- Buzzer aktif 3 pin (*active-low*)
-- Breadboard, kabel jumper, dan sumber daya 5V (USB / power bank)
+- Buzzer aktif 3 pin 
+- Breadboard, kabel jumper, dan sumber daya 5V 
 
-## Konfigurasi Pin (Wiring)
+## Konfigurasi Pin 
 | Pin ESP32 | Komponen | Keterangan |
 | :--- | :--- | :--- |
 | **GPIO21 (SDA)** | OLED SSD1306 | Jalur data I2C |
